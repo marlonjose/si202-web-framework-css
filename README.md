@@ -153,6 +153,10 @@ Para entender as regras de negócio, o escopo e a arquitetura técnica da aplica
 
 ![Página de categorias](docs/telas/categorias.png)
 
+### Mobile (375px: menu hambúrguer, cards em 2 colunas e tabela com rolagem horizontal)
+
+<img src="docs/telas/produtos-mobile.png" alt="Tela de produtos no celular, com 375px de largura" width="320" />
+
 ---
 
 https://github.com/marlonjose/si202-web-framework-css
