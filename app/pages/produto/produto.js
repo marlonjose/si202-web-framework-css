@@ -5,6 +5,10 @@
 $(async function () {
   await Repositorio.verificarApiFake();
   UI.atualizarBadgeModo(Repositorio.modoLocal);
+  // JSON Server desligado: avisa com mensagem clara (o app segue no Web Storage)
+  if (Repositorio.modoLocal) {
+    UI.toast('JSON Server desligado: os dados ficam salvos só neste navegador.', 'alerta');
+  }
 
   let produtoEmEdicao = null; // null = cadastro novo
 

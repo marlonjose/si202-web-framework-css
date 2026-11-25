@@ -19,7 +19,7 @@ Para entender as regras de negócio, o escopo e a arquitetura técnica da aplica
 - 🎨 [Design System](docs/design-tokens.md) - Identidade visual (tokens SCSS aplicados ao Bootstrap).
 - 🖼️ Prototipação (Google Stitch) - Protótipo navegável mobile e desktop: <https://stitch.withgoogle.com/projects/17953296490233439770>
   - Cópia local das telas geradas: [code.html](docs/prototipo/code.html) + [screen.png](docs/prototipo/screen.png).
-- 🌐 Site em Produção - GitHub Pages: a partir da Entrega 3
+- 🌐 Site em Produção - GitHub Pages: <https://marlonjose.github.io/si202-web-framework-css/> (para ver os dados da API fake, deixe o JSON Server rodando no seu computador com `npm run api`)
 
 ## 🧭 Justificativa das escolhas técnicas
 
