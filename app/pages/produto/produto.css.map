@@ -1,1 +1,1 @@
-{"version":3,"sourceRoot":"","sources":["../../../scss/pages/produto.scss","../../../scss/_tokens.scss"],"names":[],"mappings":"AAOA;EACE;EACA,OCOQ;EDNR,aCiBU","file":"produto.css"}
+{"version":3,"sourceRoot":"","sources":["../../../scss/pages/produto.scss","../../../scss/_variables.scss"],"names":[],"mappings":"AASA;EACE;EACA,OCIQ;EDHR,aC4BU","file":"produto.css"}
