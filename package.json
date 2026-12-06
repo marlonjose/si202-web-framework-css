@@ -15,7 +15,7 @@
     "deploy": "gh-pages -d dist"
   },
   "keywords": [],
-  "author": "",
+  "author": "Marlon José",
   "license": "MIT",
   "description": "Projeto da disciplina SI202 - Desenvolvimento de Páginas Web com Framework e CSS",
   "dependencies": {
